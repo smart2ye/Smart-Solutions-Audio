@@ -3,6 +3,8 @@
     <application
         android:theme="@style/AppTheme"
         android:label="Smart Solutions Audio"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher"
         android:allowBackup="false"
         android:supportsRtl="true">
 
